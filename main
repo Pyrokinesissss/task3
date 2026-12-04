@@ -153,7 +153,7 @@ public class Main {
             sum += numbers.get(i);
         }
         
-        average = sum / numbers.size();
+        double average = (double) sum / numbers.size();
         
         System.out.println(sum);
         System.out.println(average);
